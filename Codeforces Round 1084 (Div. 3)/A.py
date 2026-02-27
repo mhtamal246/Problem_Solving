@@ -3,4 +3,9 @@ inp= sys.stdin.readline
 
 t= int(input())
 
-print(t)
+for test in range(t):
+    n= int(input())
+    a=list(map(int, input().split()))
+    
+    
+    
