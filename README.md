@@ -42,7 +42,7 @@ python3 B.py
 
 ## Profiles
 
-- Codeforces: [t0mat0](https://codeforces.com/profile/YOUR_HANDLE)
+- Codeforces: [t0mat0](https://codeforces.com/profile/t0mat0)
 
 ## Tech
 
